@@ -1,4 +1,4 @@
-# UrbanICL
+# Urban In-context Learning: A New Paradigm for Urban Indicator Prediction (UrbanICL)
 
 This repository contains the code for the UrbanICL project.
 
